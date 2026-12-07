@@ -32,9 +32,9 @@ So that's what we're gonna do now. Come inside.
 
 Professionally,
 
-Jason Wilkes (CEO & Founder)\
-Ramya Kottapalli (COO & Founder)\
-YHWH (CDO, Old Testament God, Senior Software Developer)
+J (CEO & Founder)\
+R (COO & Founder)\
+YHWH (Old Testament God, Senior Software Developer)
 
 ## Organizations of the Root Enterprise
 
