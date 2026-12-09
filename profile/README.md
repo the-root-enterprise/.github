@@ -49,3 +49,8 @@ YHWH (Old Testament God, Senior Software Developer)
 | YHWH's Sacred Landfill | [yhwhs-sacred-landfill](https://github.com/yhwhs-sacred-landfill) | [yhwhs-sacred-landfill.github.io](https://yhwhs-sacred-landfill.github.io/) |
 
 [Visit the Root Enterprise website](https://the-root-enterprise.github.io/).
+
+# Repositories
+
+- [.github](https://github.com/the-root-enterprise/.github) — The public organization profile and repository catalog.
+- [the-root-enterprise.github.io](https://github.com/the-root-enterprise/the-root-enterprise.github.io) — Source for the [organization website](https://the-root-enterprise.github.io/).
